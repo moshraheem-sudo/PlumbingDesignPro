@@ -1,0 +1,8 @@
+{
+  "table_number": "Table 710.1(1)",
+  "source_note": "TEMPLATE ONLY - Replace with values from your licensed ICC IPC 2024 edition",
+  "rows": [
+    {"pipe_category": "building_drain", "nominal_in": 4.0, "slope_in_per_ft": 0.25, "max_dfu": 216, "max_dfu_per_interval": null},
+    {"pipe_category": "building_drain", "nominal_in": 6.0, "slope_in_per_ft": 0.25, "max_dfu": 840, "max_dfu_per_interval": null}
+  ]
+}
